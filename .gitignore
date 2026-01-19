@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Python virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded files
+data/uploads/
+
+# Streamlit internal files
+.streamlit/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
